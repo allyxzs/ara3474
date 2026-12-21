@@ -1,0 +1,10 @@
+name: ara3474
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Raised Beds Care Coach — plans a gentle care routine for raised beds: sessions, minutes per plant and review time (ARA 3474, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3474:
+    main: src/main.cr
